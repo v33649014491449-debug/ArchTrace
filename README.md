@@ -4,7 +4,7 @@
 
 [打开海外访客演示](https://archtrace-visitor-xpjbrlq5.edgeone.cool/) · [访客版源码与离线入口](docs/index.html)
 
-[63 秒演示视频](media/archtrace-demo.mp4) · [桌面实拍](media/desktop-workspace.png) · [手机实拍](media/mobile-workspace.png) · [演示用 PDF 与 DXF](media/samples/)
+[63 秒演示视频](media/archtrace-demo.mp4) · [路演 PDF](media/pitch/ArchTrace-Pitch.pdf) · [可编辑 PPT](media/pitch/ArchTrace-Pitch.pptx) · [三分钟讲稿](media/pitch/ArchTrace-SpeakerScript.md) · [桌面实拍](media/desktop-workspace.png) · [手机实拍](media/mobile-workspace.png) · [演示用 PDF 与 DXF](media/samples/)
 
 ## 评委可以怎样体验
 
