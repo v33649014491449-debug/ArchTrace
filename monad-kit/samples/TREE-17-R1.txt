@@ -1,0 +1,4 @@
+ArchTrace fictional public park / DEMO-PARK-001
+Component: TREE-17
+Drawing R1: Example species A, specimen height 3m.
+This text is a fictional workflow fixture, not an engineering drawing.

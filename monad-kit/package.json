@@ -1,0 +1,29 @@
+{
+  "name": "archtrace-monad",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "local:demo": "npm run compile && node scripts/local-demo.mjs",
+    "compile": "hardhat compile && node scripts/export-web.mjs",
+    "test": "node scripts/test-networks.mjs && node scripts/test-contract.mjs",
+    "probe:networks": "node scripts/probe-networks.mjs",
+    "preflight": "node --env-file-if-exists=.env scripts/preflight.mjs",
+    "deploy:testnet": "node --env-file-if-exists=.env scripts/deploy.mjs",
+    "verify": "node --env-file-if-exists=.env scripts/verify.mjs",
+    "dev": "vite web --host 127.0.0.1 --port 8788",
+    "build": "vite build web --outDir ../dist"
+  },
+  "dependencies": {
+    "ethers": "6.17.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-verify": "3.1.4",
+    "hardhat": "3.14.0",
+    "solc": "0.8.31",
+    "vite": "7.3.7"
+  }
+}

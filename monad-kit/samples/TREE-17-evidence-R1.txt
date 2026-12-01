@@ -1,0 +1,5 @@
+ArchTrace fictional inspection evidence
+Component: TREE-17
+Claimed drawing revision: 1
+Fictional contractor declares species A, height 3m.
+This is text fixture evidence, not a photograph or proof of construction.

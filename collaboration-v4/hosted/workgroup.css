@@ -1,0 +1,94 @@
+.workgroup-links {
+  margin: 8px 0 20px;
+}
+.workgroup-links a, .workgroup-actions a {
+  text-decoration: none;
+}
+.workgroup-attachment {
+  padding: 12px 14px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.workgroup-attachment > strong, .workgroup-attachment > small {
+  display: block;
+}
+.workgroup-attachment > small {
+  color: var(--muted);
+  font-size: 10px;
+  margin: 5px 0 8px;
+}
+.workgroup-actions, .workgroup-drafts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 8px;
+}
+.workgroup-actions a, .workgroup-actions button, .workgroup-chip {
+  border-radius: 14px;
+  padding: 5px 9px;
+  background: #ffffffa6;
+  color: #23394f;
+  font-size: 11px;
+}
+.workgroup-drafts {
+  margin: 5px 0;
+  max-height: 84px;
+  overflow: auto;
+}
+.workgroup-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+}
+.workgroup-chip > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.workgroup-chip button {
+  font-size: 16px;
+  line-height: 1;
+}
+.workgroup-pending {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+.workgroup-pending button {
+  color: #243f78;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.workgroup-error {
+  color: #843d4c;
+  font-size: 12px;
+  padding: 5px 0;
+  overflow-wrap: anywhere;
+}
+.composer-tools .workgroup-return {
+  width: auto;
+  height: auto;
+  margin-left: auto;
+  padding: 4px 8px;
+  font-size: 10px;
+}
+.message[data-workgroup-message] .message-body {
+  min-width: 0;
+}
+.message[data-workgroup-message] .bubble {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  .workgroup-actions a, .workgroup-actions button {
+    min-height: 32px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .workgroup-links {
+    flex-wrap: wrap;
+  }
+}

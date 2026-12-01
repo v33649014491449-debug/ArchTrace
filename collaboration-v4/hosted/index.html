@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#aac7e2">
+  <title>ArchTrace · 共建工作台</title>
+  <!-- 开发时拆成三个文件，交付时构建脚本会把它们全部装进一个 HTML。 -->
+  <link rel="stylesheet" href="./classic.css"><link rel="stylesheet" href="./workgroup.css">
+</head>
+<body>
+  <!-- 背景光团只负责视觉；不会影响文件哈希或签审结果。 -->
+  <div class="ambient" aria-hidden="true"><i></i><i></i><i></i><div class="grain"></div></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="ArchTrace 首页"><span class="brand-mark">a<span>↗</span></span><span>ArchTrace<small>让每一次变更，有迹可循。</small></span></a>
+      <div class="top-center"><span class="live-dot"></span> 共建工作台 <span class="version-tag">COLLAB / 04</span></div>
+      <div class="top-actions"><button id="guideButton" class="quiet">使用指南 ↗</button><button id="phoneButton" class="quiet">手机预览</button><span class="avatar user-avatar">K</span></div>
+    </header>
+    <div class="workspace">
+      <!-- 左侧是信息入口：通知、工作组以及可拖入项目的模块。 -->
+      <aside class="left-pane pane" id="activityPane" aria-label="动态与模块">
+        <div class="side-brand"><span class="eyebrow">YOUR SPACE</span><h2>一起，把事做好。</h2></div>
+        <nav class="side-nav"><button class="active" data-nav="chat"><span>◌</span> 工作组 <b>01</b></button><button data-nav="activity"><span>↗</span> 变更动态 <b id="noticeCount">0</b></button><button data-nav="projects"><span>▧</span> 项目空间 <b id="projectCount">3</b></button></nav>
+        <div class="section-label">我的工作组 <span>＋</span></div>
+        <button class="group-card" data-nav="chat"><span class="group-icon">✳</span><span>河畔公园 · 共建组<small>设计 / 施工 / 园林</small></span><span class="group-status"></span></button>
+        <div class="section-label">刚刚发生 <span id="activityTotal">0</span></div>
+        <div id="activityList" class="activity-list"></div>
+        <div class="section-label">可用模块 <button id="createModule" class="tiny-button" aria-label="创建自定义模块">＋</button></div>
+        <p class="side-hint">拖到右侧流程，或点 ＋ 添加</p>
+        <div id="moduleLibrary" class="module-library"></div>
+        <div class="side-footer"><span class="live-dot"></span> 本机保存 · 角色为演示身份 <button id="exportButton" class="tiny-button" title="导出项目证据">↗</button></div>
+      </aside>
+      <!-- 中间是真正可输入的本地群聊，富卡片关联右侧的项目和文件。 -->
+      <main class="chat-pane pane" id="chatPane" aria-label="工作组聊天">
+        <div class="pane-header chat-header"><div><span class="eyebrow">WORKGROUP / 01</span><h1>河畔公园 · 共建组 <span class="group-dot">●</span></h1></div><button id="membersButton" class="members" title="查看演示成员"><span class="avatar blue">设</span><span class="avatar mint">监</span><span class="avatar peach">园</span><span class="member-count">+3</span></button></div>
+        <div class="chat-scroll" id="chatScroll">
+          <div class="day-divider"><span>今天 · 共建从一份图纸开始</span></div>
+          <article class="welcome-card">
+            <div class="welcome-copy"><span class="eyebrow">ONE SPACE. EVERY CHANGE.</span><h2>想法在这里碰撞。<br>信任在这里接力。</h2><p>图纸、现场、苗木。<br>把讨论接到真实的审理步骤上。</p><button id="tourButton" class="dark-button">开始一次接力 <span>↗</span></button></div>
+            <svg class="site-art" viewBox="0 0 460 350" role="img" aria-label="公园和建筑的抽象示意图"><defs><linearGradient id="river" x2="1" y2="1"><stop stop-color="#83b9fd"/><stop offset="1" stop-color="#6ddecc"/></linearGradient><linearGradient id="tower" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#c6d5ff"/></linearGradient></defs><g transform="translate(240 170) rotate(-25)"><rect x="-170" y="-100" width="340" height="235" rx="35" fill="#bfdfb6"/><path d="M-150 80 Q-55-90 20 0 T180 100" fill="none" stroke="url(#river)" stroke-width="45"/><path d="M-160-35 L145-35 M-65-90 L-65 120" stroke="#f5ebd7" stroke-width="16"/><rect x="5" y="-100" width="105" height="105" rx="13" fill="#7995d6" transform="translate(12 12)"/><rect x="5" y="-145" width="105" height="115" rx="13" fill="url(#tower)"/><path d="M20-126 H95 M20-104 H95 M20-82 H95 M20-60 H95" stroke="#779edb" stroke-width="6"/><rect x="-135" y="-80" width="45" height="35" rx="7" fill="#f9faff"/><circle cx="-115" cy="60" r="25" fill="#428e6b"/><circle cx="-127" cy="47" r="23" fill="#84bb83"/><circle cx="125" cy="70" r="29" fill="#4d9673"/><circle cx="115" cy="53" r="27" fill="#9ac689"/><circle cx="-18" cy="-65" r="20" fill="#55a488"/><circle cx="-25" cy="-80" r="18" fill="#a8d696"/><circle cx="-5" cy="105" r="18" fill="#8cbe7f"/></g><g fill="#fff" stroke="#cbd8e8"><rect x="42" y="42" width="106" height="39" rx="20"/><rect x="283" y="262" width="130" height="39" rx="20"/></g><g fill="#283e4e" font-size="13" font-family="sans-serif"><text x="58" y="67">A-031 / 新版本</text><text x="299" y="287">苗木 T-016 / 在途</text></g><circle cx="144" cy="81" r="6" fill="#6784eb"/><circle cx="287" cy="262" r="6" fill="#49b795"/></svg>
+          </article>
+          <div id="messages" class="messages" aria-live="polite"></div>
+          <div class="chat-end-note">讨论连着流程，文件连着证据。</div>
+        </div>
+        <form id="chatForm" class="composer"><div class="composer-tools"><button type="button" id="shareButton" title="分享当前项目卡片">＋</button><span id="chatRoleLabel">项目负责人</span><span class="local-pill">本地演示群聊</span></div><div class="composer-input"><textarea id="chatInput" rows="1" placeholder="发消息，或粘贴公开网页链接…" aria-label="聊天消息"></textarea><button type="submit" class="send-button" aria-label="发送消息">↑</button></div><small>消息保存在这台设备；未连接其他人的账号。</small></form>
+      </main>
+      <!-- 右侧负责项目、模块的先后次序、文件和每一步的签审。 -->
+      <section class="project-pane pane" id="projectPane" aria-label="项目与审理流程">
+        <div class="pane-header project-header"><div><span class="eyebrow">PROJECT SPACE</span><h2>把流程，拼起来。</h2></div><button id="addProject" class="circle-button" aria-label="添加项目">＋</button></div>
+        <div class="project-scroll" id="projectScroll">
+          <div id="projectShelf" class="project-shelf"></div>
+          <article class="project-hero" id="projectHero"></article>
+          <div class="role-bar"><span>当前演示身份</span><select id="roleSelect" aria-label="当前演示身份"></select></div>
+          <div class="flow-toolbar"><span>审理接力 <b id="flowCount">0</b></span><div><button id="autoDemo" class="tiny-button">体验一轮 ↗</button><button id="libraryButton" class="tiny-button">添加模块 ＋</button></div></div>
+          <p class="flow-hint">抓住 ⋮⋮ 调整顺序。打开卡片上传、签审。</p>
+          <div id="workflow" class="workflow"></div>
+          <button id="newFlowModule" class="add-flow">＋ 自定义一个步骤</button>
+          <div class="proof-bar"><div><span class="live-dot"></span><span id="proofLabel">接力准备中</span></div><button id="verifyButton">核验证据 ↗</button></div>
+          <p class="proof-footnote">SHA-256 为真实计算。签审与多人身份为模拟；本版尚未把证据写入区块链。</p>
+        </div>
+      </section>
+    </div>
+    <nav class="mobile-nav" aria-label="手机导航"><span class="mobile-pill"></span><button class="active" data-mobile="chat">◌ <span>工作组</span></button><button data-mobile="projects">▧ <span>项目</span></button><button data-mobile="activity">↗ <span>动态</span></button></nav>
+  </div>
+  <dialog id="modal" class="modal"><div class="modal-head"><span id="modalEyebrow" class="eyebrow">ARCHTRACE / WORKSPACE</span><button id="closeModal" class="close-button" aria-label="关闭">×</button></div><div id="modalBody"></div></dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <canvas id="effects" aria-hidden="true"></canvas>
+  <input type="file" id="filePicker" multiple hidden>
+  <input type="file" id="workgroupFilePicker" aria-label="选择工作组附件" multiple hidden>
+  <!-- SHA 库与原版本相同；MIT 许可随交付文件一起提供。 -->
+  <script src="./sha256.js"></script>
+  <script src="./engine.js"></script>
+  <script src="./documents.js"></script><script src="./bridge.js"></script>
+  <script src="./workspace.js"></script>
+</body>
+</html>

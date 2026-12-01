@@ -1,0 +1,8 @@
+# Preserve the exact HTML bytes used for the publicly verified release.
+docs/index.html -text
+*.png binary
+*.webp binary
+*.ttf binary
+*.mp4 binary
+*.pdf binary
+*.pptx binary

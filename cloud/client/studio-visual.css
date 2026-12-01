@@ -1,0 +1,265 @@
+/* V5.2: established layout; material system is defined below. No business changes. */
+@font-face{font-family:Manrope;src:url('/assets/fonts/Manrope-variable.ttf') format('truetype');font-style:normal;font-weight:200 800;font-display:swap}
+:root{
+  --ink:#183b50;--muted:#496779;--line:rgba(255,255,255,.70);--radius:26px;
+  --shadow:0 18px 38px -28px #274d786b,0 3px 9px #3252700a,inset 0 1px 1px #ffffffed,inset 1px 0 0 #ffffff70,inset 0 -1px 1px #c4d8ec66;
+  font-family:Manrope,"Segoe UI","Microsoft YaHei UI",sans-serif;
+}
+.ribbon-a{left:16%;top:-56%;}
+.ribbon-b{top:69%;}
+.ribbon-c{left:69%;}
+.orb-a{left:-120px;top:57%;}.orb-b{right:12%;top:8%;width:210px;height:210px;}
+.pane:after,.light-surface:after,.auth-card:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;}
+.brand-emblem{width:44px;height:44px;display:grid;place-items:center;flex-shrink:0;border:1px solid #ffffffaa;border-radius:15px;}
+.brand-emblem img{width:37px;height:37px}.brand{gap:10px}
+.brand>.brand-name{font-size:25px;letter-spacing:-1.3px;font-weight:650;line-height:1.1}
+.brand small{font-size:8px;letter-spacing:1.7px;margin-top:5px}
+.editorial-title{font-weight:500!important;letter-spacing:-.8px!important;line-height:1.2}
+.eyebrow{font-size:8px;letter-spacing:1.5px;line-height:1.7;font-weight:650}.edition{font-size:8px;letter-spacing:1.5px}
+.app-shell{padding:16px 22px 22px;gap:16px;max-width:1940px;margin:auto}
+.workspace-grid{grid-template-columns:210px minmax(0,1fr) 340px;gap:18px}
+.topbar{min-height:49px}.topbar .brand-emblem{width:39px;height:39px;border-radius:13px}.topbar .brand-emblem img{width:33px;height:33px}
+.pane-header,.flow-pane .pane-header{padding:14px 24px 13px;min-height:76px;align-items:center;border-bottom:1px solid #ffffff55}
+.pane-header h2{font-size:23px;margin:5px 0 0}.pane-header .eyebrow{display:block;font-size:8px;letter-spacing:1.6px;}
+.members .avatar{width:28px;height:28px;font-size:10px}.sidebar{padding:24px 17px 18px}.sidebar-heading h2{font-size:19px;margin-top:7px}
+.side-nav{margin:24px 0;gap:5px}.side-nav button{padding:12px 10px}.sidebar-bottom p{font-size:16px;line-height:1.8}
+.group-card{margin-bottom:23px}
+.chat-scroll{padding:18px 24px 16px;scroll-behavior:auto}
+.project-brief{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:16px;min-height:146px;padding:14px 20px;border:1px solid #ffffffbc;border-radius:21px;overflow:hidden}
+.brief-copy{position:relative;z-index:1;align-self:center;min-width:0}.brief-copy .eyebrow{display:block;font-size:7px;letter-spacing:1.5px;}
+.brief-copy h1{font-size:clamp(27px,2.35vw,35px);font-weight:450;line-height:1.12;letter-spacing:-1.25px;margin:9px 0;white-space:nowrap}
+.brief-copy p{font-size:12px;line-height:1.85;margin:0;}.brief-copy p span{font-size:10px;}
+.brief-action{display:flex;flex-direction:column;gap:9px;justify-content:center;align-items:stretch;position:relative;z-index:1}
+.drawing-mini{position:relative;height:72px;border-radius:12px;border:1px solid #ffffffdc;padding:6px 11px;transform:rotate(-3deg)}
+.drawing-mini:before{content:"";position:absolute;inset:3px -3px -3px 3px;z-index:-1;border:1px solid #ffffff80;border-radius:12px;transform:rotate(6deg);}
+.drawing-mini>span{display:block;font-size:5px;letter-spacing:1px;}.drawing-mini .blueprint{height:37px;margin:7px 15px 4px;background-size:12px 12px;}.drawing-mini .blueprint i:nth-child(3){width:12px;height:12px}
+.drawing-mini>small{font-size:5px;display:block;text-align:right;}
+.brief-action .dark-button{margin:0;justify-content:space-between;min-height:32px;padding:8px 13px;font-size:10px;border-radius:30px;}
+.context-strip{display:flex;padding:8px 1px 5px;font-size:9px;line-height:1.6}.context-strip button{display:inline-block;font-size:9px;padding:4px 0;}
+.day-divider{margin:3px 0 13px;gap:12px;font-size:9px;}.day-divider b{font-size:7px;font-weight:550;letter-spacing:1.5px;margin-right:4px}
+.message{margin-bottom:24px;gap:11px}.message-main{max-width:88%}.message>.avatar{width:29px;height:29px;font-size:11px}
+.message-bubble{font-size:13px;line-height:1.9;padding:13px 16px;border-radius:3px 18px 18px;}
+.own .message-bubble{border-radius:18px 3px 18px 18px;}
+.message-label{margin:0 0 7px;font-size:10px}
+.composer{margin:0 16px 16px;padding:9px 15px 10px;border-radius:21px;}
+.composer textarea{font-size:12px;min-height:44px}.composer-top{gap:7px}.composer-top .icon-button{min-height:30px;min-width:30px}
+.flow-scroll{padding:18px 20px 22px}.project-tags{margin-bottom:13px}.project-tags>span{padding:7px 11px}
+.project-summary{padding:21px 20px 18px;border-radius:21px;}
+.project-summary .eyebrow{font-size:6.5px;letter-spacing:1.3px;}.project-summary h3{font-weight:450;font-size:27px;line-height:1.1;letter-spacing:-.8px;margin:16px 0 10px}.project-summary p{margin-bottom:17px;font-size:9px;}
+.flow-card{border-radius:19px}
+.auth-story>.auth-display{font-size:clamp(46px,4.8vw,74px);font-weight:450;letter-spacing:-3.8px;line-height:1.06;margin:24px 0}
+.auth-story>.lead{font-size:14px}.auth-story>.eyebrow{letter-spacing:2px}
+.auth-avatar{font-family:inherit;border-radius:20px;}.auth-card h2{font-weight:500;font-size:29px;letter-spacing:-1px}.auth-card>.eyebrow{font-size:7px;letter-spacing:1.6px}.contrast .glass:after,.contrast .light-surface:after{display:none}
+@media(min-width:1650px){.workspace-grid{grid-template-columns:235px minmax(0,1fr) 385px;gap:22px}.app-shell{padding:22px 28px}.chat-scroll{padding:20px 28px}.project-brief{grid-template-columns:minmax(0,1fr) 185px;min-height:174px;padding:21px 25px}.brief-copy h1{font-size:37px}.pane-header,.flow-pane .pane-header{padding:20px 28px}.sidebar{padding:25px 22px}.flow-card{padding:20px 18px}.message-bubble{font-size:14px}}
+@media(max-width:1150px){.workspace-grid{grid-template-columns:170px minmax(0,1fr) 300px;gap:12px}.app-shell{padding:12px}.sidebar{padding:23px 11px}.sidebar-heading h2{font-size:17px}.pane-header,.flow-pane .pane-header{padding:17px 18px;min-height:78px}.pane-header h2{font-size:21px}.chat-scroll{padding:15px}.project-brief{grid-template-columns:minmax(0,1fr);padding:17px;gap:10px;min-height:0}.brief-copy h1{font-size:29px;margin:9px 0}.brief-copy p br{display:none}.brief-copy p span{display:none}.brief-action{align-items:flex-start}.drawing-mini{display:none}.brief-action .dark-button{min-width:155px}.context-strip{display:flex;flex-wrap:wrap;gap:2px}.flow-scroll{padding:16px}.project-summary h3{font-size:26px}}
+@media(max-width:900px){.workspace-grid{grid-template-columns:minmax(0,1fr) 310px}.auth-story>.auth-display{font-size:49px;letter-spacing:-2.5px}}
+@media(max-width:680px){
+ .app-shell{padding:12px 10px calc(83px + env(safe-area-inset-bottom));gap:13px}.workspace-grid{display:flex;gap:0}.topbar{min-height:41px;padding:0 3px}.topbar .brand>.brand-name{font-size:22px}.topbar .brand small{font-size:6px;letter-spacing:1.1px}.topbar .brand-emblem{width:34px;height:34px;border-radius:12px}.topbar .brand-emblem img{width:29px;height:29px}
+ .pane{border-radius:24px}.pane-header,.flow-pane .pane-header{padding:16px 18px 14px;min-height:74px}.pane-header h2{font-size:22px}.pane-header .eyebrow{font-size:7px}.members .avatar{width:25px;height:25px}
+ .chat-scroll{padding:13px 14px 12px}.project-brief{grid-template-columns:minmax(0,1fr) 108px;gap:10px;min-height:142px;padding:16px 13px;border-radius:18px}.brief-copy .eyebrow{font-size:5.5px;letter-spacing:.7px}.brief-copy h1{font-size:26px;letter-spacing:-1.2px;white-space:normal;max-width:175px;margin:9px 0}.brief-copy p{font-size:10px;line-height:1.7}.brief-copy p br{display:block}.brief-copy p span{display:none}
+ .brief-action{align-items:stretch;gap:8px}.drawing-mini{display:block;height:70px;padding:6px 7px}.drawing-mini .blueprint{height:28px;margin:6px 8px 3px}.drawing-mini>span{font-size:4px;letter-spacing:.5px}.drawing-mini>small{font-size:4px}.brief-action .dark-button{min-width:0;min-height:44px;font-size:9px;padding:8px;gap:5px}
+ .context-strip{padding:10px 0 7px;font-size:8px;gap:0}.context-strip button{font-size:8px}.day-divider{margin:3px 0 17px;font-size:8px;gap:9px}.day-divider b{font-size:6px;letter-spacing:.7px}
+ .message{gap:8px;margin-bottom:19px}.message-main{max-width:86%}.message-label{font-size:8px;gap:7px}.message-label time{font-size:8px}.message>.avatar{width:25px;height:25px;font-size:10px}.message-bubble{font-size:12px;padding:10px 12px;line-height:1.8}
+ .composer{margin:0 10px 11px;padding:7px 11px 9px;border-radius:19px}.composer-top>span{font-size:8px}.composer textarea{font-size:11px;min-height:40px}.mobile-nav{bottom:calc(13px + env(safe-area-inset-bottom));}
+ .auth-top .brand>.brand-name{font-size:24px}.auth-card h2{font-size:28px}.auth-avatar{height:57px;width:57px}.auth-card{padding:29px 25px}.auth-card>.eyebrow{font-size:7px}
+}
+@media(max-width:360px){.project-brief{grid-template-columns:minmax(0,1fr) 96px}.brief-copy h1{font-size:23px}.brief-action .dark-button{font-size:7px}}
+@media(prefers-reduced-motion:reduce){.pane:after,.light-surface:after,.auth-card:after{display:none}}
+/* MATERIAL SYSTEM — matte stage / iridescent carrier / clear raised controls. */
+:root {
+  --ink:#000; --muted:#000; --line:#ffffffb3;
+  --glass-edge:rgba(44,49,62,.22);
+  --clear-shadow:0 10px 16px -12px #17253780,0 3px 5px #26304312,
+    inset 0 2px 1px #ffffffed,inset 1px 0 1px #ffffffb3,
+    inset -1px -2px 2px #4a58634a,inset 0 -5px 8px #ffffff40;
+}
+body {color:#000;background:#e7e5e1}
+.world {background:#e7e5e1 url('/assets/prismatic-environment.png') center/cover no-repeat}
+.world :is(.sky,.ribbon,.orb,.grid-floor) {display:none}
+/* Parent blur would flatten the layers beneath every clear child. */
+.glass {
+  isolation:isolate;background:#ffffff14;
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+  border-color:var(--glass-edge);box-shadow:var(--clear-shadow);
+}
+.glass::before {border:0;box-shadow:none;z-index:-1}
+.pane {
+  background:linear-gradient(125deg,#ffffff28,#ffffff08 48%,#ffffff20);
+  border:1px solid #343b502e;
+  box-shadow:0 24px 35px -24px #34323f85,0 7px 9px -8px #232d3f59,
+    inset 0 3px 2px #ffffffed,inset 2px 0 2px #ffffffe0,
+    inset -2px -3px 3px #47536640,inset 0 -6px 10px #ffffff75;
+}
+.pane::before {
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(123deg,#83e6e740 0,#b1dfef18 33%,#dac6f037 72%,#fae5b044);
+}
+.sidebar::before {background:linear-gradient(145deg,#86e3e650,#d2eef21c 57%,#f3ead936)}
+.flow-pane::before {background:linear-gradient(156deg,#c0b1f34d,#e7ddff20 48%,#f3e7cb38)}
+.pane-header {border-bottom-color:#41485920}
+.pane:after,.light-surface:after,.auth-card:after {background:none;box-shadow:none;opacity:1}
+/* Raised clear surfaces: sparse tint, directional edges and contact shadows. */
+:is(.project-brief,.message-bubble,.flow-card,.composer,.auth-card,.project-summary) {
+  position:relative;isolation:isolate;
+  background:linear-gradient(120deg,#ffffff23,#ffffff07 48%,#ffffff19);
+  border:1px solid var(--glass-edge);box-shadow:var(--clear-shadow);
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+}
+.project-brief {
+  background:linear-gradient(115deg,#b2f0ee30,#ffffff0b 48%,#d0bdf52b);
+  box-shadow:0 15px 23px -19px #263043b3,0 2px 3px #2630430f,
+    inset 0 3px 2px #fffffff2,inset 2px 0 2px #ffffffc9,
+    inset -2px -2px 3px #505c6845,inset 0 -8px 13px #ffffff3d;
+}
+.message-bubble {border-radius:5px 20px 20px;background:#ffffff12}
+.own .message-bubble {border-radius:20px 5px 20px 20px;background:#b7e9cc2b}
+.flow-card {background:#ffffff0c}
+.flow-card.approved {background:linear-gradient(125deg,#c8f2d230,#ffffff0e)}
+@media (hover:hover) and (pointer:fine) {
+  /* Match the hover shadow stack so the existing contact shadow can fade in. */
+  body:not(.contrast) .flow-card:enabled {box-shadow:0 13px 18px -13px transparent,var(--clear-shadow)}
+  body:not(.contrast) .flow-card:enabled:hover {background-color:#ffffff29;box-shadow:0 13px 18px -13px #2734459c,var(--clear-shadow)}
+}
+.composer {
+  background:linear-gradient(118deg,#ffffff38,#ffffff0c 60%,#fff4d926);
+  box-shadow:0 14px 25px -16px #2630438f,0 3px 5px #26304312,
+    inset 0 3px 2px white,inset 2px 0 2px #ffffffa6,
+    inset -2px -3px 3px #4a586352,inset 0 -7px 12px #ffffff66;
+}
+.project-summary {background:linear-gradient(125deg,#97e6e952,#dad6f547 50%,#f0dfae80)}
+.project-summary:before {border-color:#ffffff59;opacity:.4}
+.progress-track {background:#0000001f}
+.progress-track i {background:linear-gradient(90deg,#247d6c,#6d5ca1)}
+.auth-card {
+  background:linear-gradient(130deg,#ffffff3d,#ffffff14 50%,#ffffff2b);
+  box-shadow:0 32px 55px -32px #202b3f9c,0 8px 15px -9px #30334066,
+    inset 0 3px 2px white,inset 2px 0 2px #ffffffcc,inset -2px -3px 3px #4a586340;
+}
+/* Cut out the rim center so reflected light never washes over the text. */
+@supports (mask-composite:exclude) {
+  :is(.pane,.project-brief,.message-bubble,.flow-card,.composer,.auth-card)::after {
+    content:"";position:absolute;inset:0;padding:2px;border-radius:inherit;
+    pointer-events:none;z-index:2;opacity:.92;
+    background:conic-gradient(from var(--light-angle,125deg),
+      #ffffffef 0deg,#ffffff26 48deg,#5d6a7752 85deg,#ffffffd9 120deg,
+      #8cbbca80 150deg,#f6e5b6b3 172deg,#ffffffeb 200deg,
+      #ffffff17 250deg,#7c698747 286deg,#ffffffef 340deg);
+    -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+    -webkit-mask-composite:xor;
+    mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+    mask-composite:exclude;box-shadow:none;
+  }
+  .pane::after {padding:3px}
+}
+/* Small controls: rounded meniscus with a local highlight. */
+.primary, .dark-button, .outline, .social-logins button, .circle-button, .send-button,
+.brand-emblem, .auth-avatar, .mobile-nav, .group-card, .side-nav button.selected, .project-tags>span {
+  border:1px solid #41495730;
+  background:radial-gradient(ellipse at var(--light-x,24%) var(--light-y,0%),#ffffffb3,transparent 67%),
+    linear-gradient(135deg,#ffffff21,#ffffff08 55%,#ffffff36);
+  box-shadow:0 7px 11px -8px #2630439e,inset 0 2px 1px #ffffffed,
+    inset 1px 0 1px #ffffffcc,inset -1px -2px 2px #3e4b5959,inset 0 -5px 9px #ffffff6b;
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+}
+.primary,.brief-action .dark-button,.action-row button.primary {
+  background:radial-gradient(ellipse at var(--light-x,24%) var(--light-y,0%),#ffffffb3,transparent 65%),
+    linear-gradient(120deg,#ace5d85c,#d4c5ec61 70%,#f3e3b54d);
+  color:#000;border-color:#333f4f45;box-shadow:var(--clear-shadow);
+}
+.brand-emblem img,.auth-avatar img {filter:grayscale(1) brightness(0)}
+.drawing-mini {background:#ffffff1f;box-shadow:var(--clear-shadow);border-color:#6f899e40}
+.drawing-mini::before {background:#ffffff0d;border-color:#ffffffd9;box-shadow:0 5px 9px #4a52631c}
+.drawing-mini .blueprint {opacity:.8}
+.group-card,.side-nav button.selected {background-color:#ffffff17}
+.project-tags>span.active,.chain-tabs .selected {background:#c9e7e985;border:1px solid #fff}
+.avatar {background:#ffffff63;border-color:#ffffffc9;box-shadow:inset 0 1px 1px white,0 2px 4px #3b4a571f}
+.avatar.lavender {background:#c9c3ed85}.avatar.mint {background:#b3dec970}.avatar.peach {background:#efccb880}
+.flow-number {background:#e4e9e5;border-color:#ffffffc9}
+.flow-card.approved .flow-number {background:#a2cfb4}
+.flow-card-header .status {background:#ffffff54;border-color:#ffffffa1}
+.flow-card.approved .status {background:#b8e7c287}
+.status-badge {background:#ffffff73}.status-badge.ok {background:#c8e8d1}.status-badge.pending {background:#eee1bd}
+.proof-banner,.chain-summary,.sidebar-bottom {border-color:#343f4e26}
+/* Solid black type, including formerly dark controls. */
+:is(.auth-screen,.app-shell,.drawer,.toast),
+:is(.auth-screen,.app-shell,.drawer,.toast) :is(h1,h2,h3,p,span,small,b,strong,label,button,input,select,textarea,code,time,a,div,summary,li,th,td,pre) {color:#000!important}
+.frost-title,.contrast .frost-title {background:none;-webkit-text-fill-color:currentColor;filter:none;text-shadow:none;color:#000}
+.editorial-title {font-weight:550!important}
+.brand small,.eyebrow,.edition {color:#000}
+.message-bubble,.brief-copy p,.auth-card p,.drawer p {text-shadow:none}
+input::placeholder,textarea::placeholder {color:#000;opacity:.62}
+input,select {background:#ffffff26;border:1px solid #00000025;box-shadow:inset 0 2px 4px #3b465d14,inset 0 -1px 0 #ffffffc9}
+.drawer {
+  background:linear-gradient(128deg,#f3f6f4e8,#e4e6f2e6 55%,#eee9dce8);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  box-shadow:-18px 15px 70px #1b293b40,var(--clear-shadow);
+}
+.drawer .card,.drawer .hash-box,.drawer .result-box {background:#ffffff24;border-color:#343e4b26;box-shadow:inset 0 1px 0 #fff}
+.drawer::backdrop {background:#24303e29;backdrop-filter:blur(1px)}
+.toast {background:#f3f4efed}.toast.error {background:#f3d9d5f5}
+.danger-text,.inline-error {color:#000!important}
+.mobile-nav {background:#f7f4ec94}
+.mobile-nav button.selected {background:#ffffff38;border-color:#ffffffd9;box-shadow:var(--clear-shadow)}
+/* Reading mode removes the optical layers. */
+.contrast .world {background:#e7e7e4;filter:none}
+.contrast :is(.glass,.project-brief,.message-bubble,.flow-card,.composer,.project-summary,.drawing-mini,.group-card,.primary,.dark-button) {
+  background:#f8faf8;backdrop-filter:none;-webkit-backdrop-filter:none;
+  box-shadow:0 1px 3px #00000012;border-color:#00000045;
+}
+.contrast :is(.pane,.project-brief,.message-bubble,.flow-card,.composer,.auth-card)::before,
+.contrast :is(.pane,.project-brief,.message-bubble,.flow-card,.composer,.auth-card)::after {display:none}
+@media(max-width:680px) {
+  .world {background-position:38% center}
+  .pane {box-shadow:0 16px 24px -18px #26304380,inset 0 3px 2px #ffffffed,inset -2px -3px 3px #47536640}
+  .auth-card {background:linear-gradient(135deg,#ffffff70,#ffffff40)}
+  .mobile-nav {backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+}
+@media(prefers-reduced-motion:reduce) {
+  :is(.pane,.project-brief,.message-bubble,.flow-card,.composer,.auth-card)::after {--light-angle:125deg}
+}
+@media(prefers-contrast:more) {
+  :is(.glass,.project-brief,.message-bubble,.flow-card,.composer,.project-summary) {background:#f8faf8;border-color:#00000066;backdrop-filter:none}
+  :is(.pane,.project-brief,.message-bubble,.flow-card,.composer,.auth-card)::before,
+  :is(.pane,.project-brief,.message-bubble,.flow-card,.composer,.auth-card)::after {display:none}
+}
+
+.stage.verified>span {background:#a2cfb4}
+@media(forced-colors:active) {
+  .world {background:Canvas}
+  .frost-title,.contrast .frost-title {-webkit-text-fill-color:CanvasText}
+  :is(.pane,.project-brief,.message-bubble,.flow-card,.composer,.auth-card)::after {display:none}
+  :focus-visible {outline:2px solid Highlight}
+}
+
+/* Each bevel uses its own coordinates. Nested controls keep their resting reflection
+   while the surrounding pane is tracking the pointer. */
+:is(.pane,.project-brief,.message-bubble,.flow-card,.composer,.auth-card,
+.primary,.dark-button,.outline,.social-logins button,.circle-button,.send-button,
+.brand-emblem,.auth-avatar,.mobile-nav,.group-card,.side-nav button,.project-tags>span) {
+  --light-angle:125deg; --light-x:24%; --light-y:0%;
+}
+.icon-definitions {position:absolute;overflow:hidden;pointer-events:none}
+@media (prefers-reduced-motion:no-preference) {
+  button {transition:background-color .16s ease,border-color .16s ease,box-shadow .16s ease,filter .16s ease,transform .14s ease}
+  button:enabled:active {transform:translateY(1px)}
+}
+@media (hover:hover) and (pointer:fine) {
+  body:not(.contrast) :is(.primary,.dark-button,.outline,.send-button):enabled:hover {filter:brightness(1.04)}
+  body:not(.contrast) .icon-button:enabled:hover {background-color:#ffffff3d}
+}
+@media (pointer:coarse) {
+  .composer-top .icon-button,.send-button,.top-actions .icon-button,.circle-button,.drawer .icon-button {min-width:44px;min-height:44px}
+  .auth-card .guest,.file-item button,.members,.social-logins button,.mobile-nav button {min-height:44px}
+}
+@media (max-width:680px) {
+  .app-shell {height:100dvh}
+  .composer textarea,.auth-card input,.drawer input,.drawer select {font-size:16px}
+  .composer textarea::placeholder {font-size:12px}
+}
+@media (prefers-reduced-transparency:reduce) {
+  .world {background:#e7e7e4}
+  :is(.glass,.project-brief,.message-bubble,.flow-card,.composer,.project-summary,.drawer-head) {background:#f8faf8;backdrop-filter:none;-webkit-backdrop-filter:none}
+  :is(.pane,.project-brief,.message-bubble,.flow-card,.composer,.auth-card)::before,
+  :is(.pane,.project-brief,.message-bubble,.flow-card,.composer,.auth-card)::after {display:none}
+}
+@media (prefers-reduced-motion:reduce) { .progress-track i {transition:none} }

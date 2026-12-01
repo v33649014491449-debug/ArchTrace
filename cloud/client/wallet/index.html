@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c5dce6"><title>建迹 · 链上工作台</title>
+  <link rel="icon" href="./assets/archtrace-mark-Cbm-bmTY.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/wallet-Cwdr0pw1.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="stylesheet" crossorigin href="./assets/wallet-xBfDKpjA.css">
+</head>
+<body>
+<header><div class="brand"><img class="mark" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%20fill='none'%3e%3ctitle%3eArchTrace%20·%20双拱接力%3c/title%3e%3cdefs%3e%3clinearGradient%20id='ink'%20x1='12'%20y1='8'%20x2='48'%20y2='60'%20gradientUnits='userSpaceOnUse'%3e%3cstop%20stop-color='%23163e59'/%3e%3cstop%20offset='1'%20stop-color='%23568b99'/%3e%3c/linearGradient%3e%3clinearGradient%20id='light'%20x1='26'%20y1='13'%20x2='53'%20y2='51'%20gradientUnits='userSpaceOnUse'%3e%3cstop%20stop-color='%23fbffff'/%3e%3cstop%20offset='.55'%20stop-color='%239cbfcd'/%3e%3cstop%20offset='1'%20stop-color='%2339697c'/%3e%3c/linearGradient%3e%3c/defs%3e%3cpath%20d='M13%2051V27a16%2016%200%200%201%2032%200v24'%20stroke='url(%23ink)'%20stroke-width='6'%20stroke-linecap='round'/%3e%3cpath%20d='M26%2051V29a13%2013%200%200%201%2026%200v13'%20stroke='url(%23light)'%20stroke-width='5'%20stroke-linecap='round'/%3e%3cpath%20d='M13%2040h20'%20stroke='url(%23ink)'%20stroke-width='5'%20stroke-linecap='round'/%3e%3ccircle%20cx='52'%20cy='51'%20r='3.5'%20fill='%23416e86'/%3e%3c/svg%3e" alt="" width="36" height="36"><b>ArchTrace</b></div><span class="division">建迹 / 工程签审</span><span class="network" id="networkBadge">Monad Testnet</span></header>
+<main>
+  <div class="intro"><div><p class="eyebrow">PROJECT LEDGER</p><h1>链上工作台</h1><p>选择网络，核对原件，再由责任人签审同一版本。</p></div><a class="journal-link" href="#journal">查看操作记录 ↓</a></div>
+  <section class="routes glass" aria-labelledby="routing">
+    <div class="route-head"><h2 id="routing">连接网络</h2><a href="./solana.html">查看 Solana Devnet ↗</a></div>
+    <div class="route-fields">
+      <label>目标网络<select id="network"></select></label>
+      <button id="probe" class="secondary">检测节点</button>
+      <output id="rpcState" role="status">尚未检测</output>
+    </div>
+    <p id="networkInfo"></p><p id="samples" hidden>本地演练原件 · <a id="sampleR1" download="TREE-17-R1.txt">下载 R1</a> · <a id="sampleR2" download="TREE-17-R2.txt">下载 R2</a></p>
+  </section>
+  <p id="feedback" class="feedback" role="status" hidden></p>
+  <section class="grid">
+    <article class="glass"><p class="eyebrow">IDENTITY</p><h2>责任人和构件</h2>
+      <label>本网络的项目合约地址<input id="address" placeholder="部署后填写 0x…" autocomplete="off" spellcheck="false"></label>
+      <button id="connect">连接签审钱包</button><p id="account" role="status">尚未连接</p>
+      <label>构件编号<input id="scope" value="TREE-17"></label>
+      <button id="read" class="secondary">读取当前构件状态</button>
+      <pre id="state">填写合约地址后可读取，无需钱包。</pre>
+    </article>
+    <article class="glass"><p class="eyebrow">DOCUMENT</p><h2>文件版本</h2>
+      <label>选择图纸或现场证据<input id="file" type="file"></label>
+      <label>文件 SHA-256<input id="hash" readonly placeholder="选定文件后本地计算"></label>
+      <button id="verifyFile" class="secondary">与链上图纸核对</button><p id="verification" role="status"></p>
+      <label>基础 / 证据版本<input id="revision" type="number" min="0" value="0"></label>
+      <label>变更或争议说明<textarea id="diff">TREE-17：将苗木规格从 R1 调整为 R2，需四方重审。</textarea></label>
+      <label>声明风险<select id="risk"><option value="2">苗木替换 / 四方签审</option><option value="1">技术变更 / 设计、建设、监理</option><option value="0">一般变更 / 设计、建设</option><option value="3">技术与苗木 / 四方签审</option></select></label>
+      <button id="propose">设计 · 提交变更提案</button><button id="submitEvidence" class="secondary">施工 · 提交当前版本证据</button>
+    </article>
+    <article class="glass"><p class="eyebrow">APPROVAL</p><h2>签审与验收</h2>
+      <label>提案 ID<input id="proposal" type="number" min="1" placeholder="交易成功后自动填写"></label>
+      <div class="pair"><button id="approve">批准提案</button><button id="reject" class="secondary">驳回提案</button></div>
+      <button id="publish">建设 · 发布新版本</button>
+      <label>证据 ID<input id="evidence" type="number" min="1" placeholder="交易成功后自动填写"></label>
+      <div class="pair"><button id="inspect" class="secondary">监理 · 复核</button><button id="accept">建设 · 验收</button></div>
+      <pre id="target">签名前会核对记录所属构件和版本。</pre>
+      <details><summary>争议处理</summary><p>争议原因取自变更说明。建设与监理分别投票解除后，需要重新复核。</p>
+        <button id="raiseDispute" class="secondary">发起争议并冻结构件</button><button id="resolveDispute" class="secondary">投票解除争议</button>
+      </details>
+    </article>
+  </section>
+  <section class="ledger glass" id="journal"><div><p class="eyebrow">JOURNAL</p><h2>操作记录</h2></div><div id="log" role="log" aria-live="polite">尚无操作。</div></section>
+  <footer>虚构园林样例 · 原件在浏览器内计算摘要 · 签审身份取自合约中的四方地址</footer>
+</main></body></html>
+

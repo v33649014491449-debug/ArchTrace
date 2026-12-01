@@ -1,0 +1,21 @@
+name: Verify ArchTrace
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm --prefix collaboration-v5 ci
+      - run: npm --prefix collaboration-v5 run build
+      - run: npm --prefix monad-kit ci
+      - run: npm --prefix monad-kit run compile
+      - run: npm --prefix monad-kit run build
+      - run: npm --prefix collaboration-v5 test
+      - run: npm --prefix monad-kit test
+      - run: npm --prefix cloud ci
+      - run: npm --prefix cloud run build

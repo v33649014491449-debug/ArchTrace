@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#c5dce6"><title>Solana Devnet · ArchTrace</title>
+  <script type="module" crossorigin src="./assets/solana-Bro8HO3o.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="stylesheet" crossorigin href="./assets/solana-BEz2BTQa.css">
+</head>
+<body>
+  <main class="observer">
+    <nav><a href="./">← 多网络钱包</a><span lang="en">ArchTrace</span></nav>
+    <section class="instrument" aria-labelledby="devnet-title">
+      <header><div><p class="overline" lang="en">Network observer</p><h1 id="devnet-title">Solana Devnet</h1></div><div class="strata" aria-hidden="true"><i></i><i></i><i></i></div></header>
+      <p class="intro">读取公共节点，查看已最终确认的时隙。建迹的四方签审在 EVM 钱包页办理。</p>
+      <dl>
+        <div class="reading"><dt>已最终确认的时隙 <span lang="en">Finalized slot</span></dt><dd id="slot">—</dd></div>
+        <div><dt>创世哈希</dt><dd id="genesis">等待读取</dd></div>
+        <div><dt>节点</dt><dd>api.devnet.solana.com</dd></div>
+        <div><dt>采样时间</dt><dd id="observed">—</dd></div>
+      </dl>
+      <div class="actions"><button type="button" id="refresh">读取 Devnet</button><a href="https://explorer.solana.com/?cluster=devnet" target="_blank" rel="noopener noreferrer">区块浏览器 ↗</a></div>
+      <p id="status" role="status">无需钱包。先核对创世哈希，再读取时隙。</p>
+    </section>
+  </main>
+</body>
+</html>

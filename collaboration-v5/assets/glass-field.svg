@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="none">
+  <title>青瓷、紫晶与浅金色透光曲面</title>
+  <defs>
+    <linearGradient id="base" x2=".84" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#d4e8eb"/><stop offset=".43" stop-color="#cde3e3"/>
+      <stop offset=".75" stop-color="#e6e7e3"/><stop offset="1" stop-color="#ede2d1"/>
+    </linearGradient>
+    <radialGradient id="blue" cx="0" cy=".40" r=".79">
+      <stop stop-color="#77c7da"/><stop offset=".65" stop-color="#b8e4e8" stop-opacity=".76"/><stop offset="1" stop-color="#d6e9ed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx=".97" cy=".29" r=".55">
+      <stop stop-color="#a0a5df"/><stop offset=".55" stop-color="#cec9ea" stop-opacity=".9"/><stop offset="1" stop-color="#e7e0ed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aqua" gradientUnits="userSpaceOnUse" x1="222" y1="92" x2="335" y2="322">
+      <stop stop-color="#c1eef1" stop-opacity=".51"/><stop offset=".27" stop-color="#f3ffff" stop-opacity=".49"/>
+      <stop offset=".49" stop-color="#84c7ce" stop-opacity=".67"/><stop offset=".70" stop-color="#67b7bb" stop-opacity=".74"/>
+      <stop offset=".87" stop-color="#bae5eb" stop-opacity=".35"/><stop offset="1" stop-color="#e9ffff" stop-opacity=".86"/>
+    </linearGradient>
+    <linearGradient id="aquaEdge" x2=".9" y2=".4">
+      <stop stop-color="#387d91" stop-opacity=".26"/><stop offset=".22" stop-color="#dbffff"/>
+      <stop offset=".39" stop-color="#69aeb5"/><stop offset=".6" stop-color="white"/><stop offset=".9" stop-color="#d7fffe" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="lavender" gradientUnits="userSpaceOnUse" x1="1230" y1="93" x2="1040" y2="220">
+      <stop stop-color="#b1a7da" stop-opacity=".25"/><stop offset=".28" stop-color="#efedff" stop-opacity=".91"/>
+      <stop offset=".43" stop-color="#c5c1e7" stop-opacity=".32"/><stop offset=".70" stop-color="#ae9fda" stop-opacity=".68"/>
+      <stop offset=".89" stop-color="#d0c6f0" stop-opacity=".75"/><stop offset="1" stop-color="#918ac2" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="flint" x1="0" y1=".7" x2="1" y2=".35">
+      <stop stop-color="#aca3cc" stop-opacity=".28"/><stop offset=".41" stop-color="#f9f7ff"/>
+      <stop offset=".6" stop-color="#a298ca"/><stop offset=".88" stop-color="#eee9ff"/>
+    </linearGradient>
+    <linearGradient id="amber" gradientUnits="userSpaceOnUse" x1="750" y1="694" x2="752" y2="930">
+      <stop stop-color="#fff4d7" stop-opacity=".83"/><stop offset=".27" stop-color="#fff3d6" stop-opacity=".56"/>
+      <stop offset=".52" stop-color="#e5cfa3" stop-opacity=".69"/><stop offset=".72" stop-color="#e9d7b9" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#ffefcf" stop-opacity=".85"/>
+    </linearGradient>
+    <linearGradient id="goldEdge"><stop stop-color="#f7f2df" stop-opacity=".61"/><stop offset=".25" stop-color="#fffcf1"/><stop offset=".52" stop-color="#d5bc96"/><stop offset=".75" stop-color="#fff9e6"/><stop offset="1" stop-color="#e5d7bf" stop-opacity=".54"/></linearGradient>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1440v900H0z"/>
+  <path fill="url(#blue)" d="M0 0h1440v900H0z"/>
+  <path fill="url(#violet)" d="M0 0h1440v900H0z"/>
+  <path fill="url(#aqua)" d="M-75 122C154 300 311 35 534-25L928-52C753-14 738 85 585 115S332 112 221 238 73 415-75 451Z"/>
+  <path d="M-45 405C108 366 156 277 239 193S442 143 585 115 752-15 891-42" fill="none" stroke="url(#aquaEdge)" stroke-width="2.5"/>
+  <path d="M-40 417C121 366 154 272 245 192S429 145 586 118 744-8 845-28" fill="none" stroke="#efffff" stroke-opacity=".60" stroke-width="1"/>
+  <path d="M-45 182C159 301 328 25 552-15" fill="none" stroke="url(#aquaEdge)" stroke-width="2"/>
+  <path d="M-41 398C108 351 139 257 237 175S386 84 468 58C381 95 295 148 244 185S114 339-41 406Z" fill="#efffff" opacity=".33"/>
+  <path d="M846-60C916 58 977 93 1120 146S1299 253 1481 334L1501 262C1388 239 1312 185 1263 122S1115 12 1078-60Z" fill="url(#lavender)"/>
+  <path d="M845-60C919 64 989 104 1120 146S1324 273 1469 327" fill="none" stroke="url(#flint)" stroke-width="3"/>
+  <path d="M861-61C926 56 988 98 1120 142S1321 265 1489 332" fill="none" stroke="#fff" stroke-opacity=".52" stroke-width="1.4"/>
+  <path d="M966-55C950 99 1039 250 1169 358S1350 535 1466 616L1507 552C1375 472 1294 377 1192 296S1008 85 1030-55Z" fill="url(#lavender)" opacity=".79"/>
+  <path d="M967-40C955 111 1045 259 1169 358S1351 535 1466 616" fill="none" stroke="url(#flint)" stroke-width="2.8"/>
+  <path d="M974-43C967 119 1050 255 1177 361S1352 530 1474 616" fill="none" stroke="#fdfaff" stroke-opacity=".65" stroke-width="1.2"/>
+  <path d="M-70 652C100 612 221 659 363 731S638 832 819 791 1142 674 1513 720L1510 982H-72Z" fill="url(#amber)"/>
+  <path d="M-46 650C114 617 224 662 363 731S637 832 819 791 1142 674 1480 717" fill="none" stroke="url(#goldEdge)" stroke-width="3"/>
+  <path d="M-42 682C109 641 221 683 377 751S651 837 823 797 1137 685 1470 727" fill="none" stroke="#fffce9" stroke-opacity=".53" stroke-width="1"/>
+  <path d="M-65 821C168 765 371 793 580 830s377 77 599-18 244-94 322-96L1502 776C1401 757 1320 792 1186 844s-325 93-547 41S210 780-65 863Z" fill="url(#amber)" opacity=".77"/>
+  <path d="M-50 819C171 768 371 793 580 830s377 77 599-18 244-94 322-96" fill="none" stroke="url(#goldEdge)" stroke-width="2.4"/>
+</svg>

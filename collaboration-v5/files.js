@@ -1,0 +1,4 @@
+// Local rehearsal originals stay separate from authenticated server attachments.
+const db=()=>new Promise((resolve,reject)=>{const request=indexedDB.open('archtrace-v5-originals',1);request.onupgradeneeded=()=>request.result.createObjectStore('files');request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error);});
+export async function saveOriginal(id,blob){const database=await db();try{await new Promise((resolve,reject)=>{const tx=database.transaction('files','readwrite');tx.objectStore('files').put(blob,id);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);});}finally{database.close();}}
+export async function getOriginal(id){const database=await db();try{return await new Promise((resolve,reject)=>{const request=database.transaction('files').objectStore('files').get(id);request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error);});}finally{database.close();}}

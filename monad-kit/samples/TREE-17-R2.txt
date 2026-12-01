@@ -1,0 +1,4 @@
+ArchTrace fictional public park / DEMO-PARK-001
+Component: TREE-17
+Drawing R2: Replace example species A with species B, specimen height 4m.
+Require four-party review. This fixture is not a real design instruction.
