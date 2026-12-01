@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import { defineConfig, configVariable } from "hardhat/config";
 import hardhatVerify from "@nomicfoundation/hardhat-verify";
 export default defineConfig({
@@ -5,7 +6,7 @@ export default defineConfig({
   solidity: {
     version: "0.8.31",
     // Local npm compiler avoids an unrecorded global compiler download.
-    path: "./node_modules/solc/soljson.js",
+    path: fileURLToPath(new URL("./node_modules/solc/soljson.js", import.meta.url)),
     settings: { evmVersion: "osaka", optimizer: { enabled: true, runs: 200 } },
   },
   networks: {
